@@ -5,6 +5,19 @@ The goal of this project is to explore how much genetic variation differs betwee
 Research Question: 
 How was genetic diversity in the SARS-Cov-2 genome contributed to the evolution of the major variants?
 
+Objectives: 
+-Collect SARS-CoV-2 genome sequences from Alpha, Delta, and Omicron lineages.
+
+-Compare variant genomes against the Wuhan-Hu-1 reference genome.
+
+-Perform multiple sequence alignment.
+
+-Identify nucleotide substitutions, insertions, and deletions.
+
+-Compare genetic differences among the three lineages.
+
+-Visualize mutation patterns across the viral genome.
+
 Data:
 The FASTA sequences acquired for the 3 variants Alpha, Delta and Omicron was obtained from a national health database known as the NCBI. The National Center for Biotechnology Information is a free, reliable,
 and accessible site that proves data such as DNA sequences and their accession
@@ -30,4 +43,11 @@ delta.fasta - genome fasta form
 variants.fasta - seperate variants
 reference.fasta - seperate reference
 images folder - saved plots
+
+Findings:
+Omicron is by far the most divergent. At about 106 differences it is more than double Alpha or Delta. It is also the only lineage with an insertion (9 nt, which would be a 3-codon in-frame insertion), and it has about 3x the deletions of Delta. This matches Omicron's reputation as a big evolutionary jump, which is thought to have arisen during prolonged infection rather than through gradual change.
+
+Alpha and Delta look similar in total (about 49 vs 48), but they differ in composition. Alpha's differences are weighted toward deletions (19 per genome), while Delta has more substitutions and fewer deletions (about 12).
+
+Lineages are internally very consistent.
 
